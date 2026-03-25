@@ -1,0 +1,18 @@
+.lightning-logo {
+  flex-shrink: 0;
+}
+
+.lightning-logo--glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 12px rgba(43, 51, 63, 0.3))
+            drop-shadow(0 0 40px rgba(43, 51, 63, 0.1));
+  }
+  50% {
+    filter: drop-shadow(0 0 28px rgba(43, 51, 63, 0.6))
+            drop-shadow(0 0 80px rgba(43, 51, 63, 0.2));
+  }
+}

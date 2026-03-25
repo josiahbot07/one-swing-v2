@@ -1,0 +1,153 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Helvetica Now Text Medium",
+      "role": "body"
+    },
+    {
+      "family": "Helvetica Now Text",
+      "role": "heading"
+    },
+    {
+      "family": "Helvetica Now Display Medium",
+      "role": "display"
+    }
+  ],
+  "colors": {
+    "primary": "#2B333F",
+    "accent": "#111111",
+    "background": "#FFFFFF",
+    "textPrimary": "#111111",
+    "link": "#252B34"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Helvetica Now Text Medium",
+      "heading": "Helvetica Now Text"
+    },
+    "fontStacks": {
+      "heading": [
+        "Helvetica Now Display Medium",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "body": [
+        "Helvetica Now Text",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Helvetica Now Text Medium",
+        "Helvetica",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "24px",
+      "h2": "32px",
+      "body": "12px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "4px"
+  },
+  "components": {
+    "input": {
+      "background": "#F5F5F5",
+      "textColor": "#111111",
+      "borderColor": null,
+      "borderRadius": "24px",
+      "borderRadiusCorners": {
+        "topLeft": "24px",
+        "topRight": "24px",
+        "bottomRight": "24px",
+        "bottomLeft": "24px"
+      },
+      "shadow": "none"
+    },
+    "buttonPrimary": {
+      "background": "#111111",
+      "textColor": "#FFFFFF",
+      "borderRadius": "30px",
+      "borderRadiusCorners": {
+        "topLeft": "30px",
+        "topRight": "30px",
+        "bottomRight": "30px",
+        "bottomLeft": "30px"
+      },
+      "shadow": "none"
+    },
+    "buttonSecondary": {
+      "background": "#FFFFFF",
+      "textColor": "#111111",
+      "borderRadius": "30px",
+      "borderRadiusCorners": {
+        "topLeft": "30px",
+        "topRight": "30px",
+        "bottomRight": "30px",
+        "bottomLeft": "30px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%20class%3D%22swoosh-svg%22%20focusable%3D%22false%22%20viewBox%3D%220%200%2024%2024%22%20role%3D%22img%22%20width%3D%2224px%22%20height%3D%2224px%22%20fill%3D%22none%22%20data-fc-idx%3D%220%22%3E%3Cpath%20fill%3D%22currentColor%22%20fill-rule%3D%22evenodd%22%20d%3D%22M21%208.719L7.836%2014.303C6.74%2014.768%205.818%2015%205.075%2015c-.836%200-1.445-.295-1.819-.884-.485-.76-.273-1.982.559-3.272.494-.754%201.122-1.446%201.734-2.108-.144.234-1.415%202.349-.025%203.345.275.2.666.298%201.147.298.386%200%20.829-.063%201.316-.19L21%208.719z%22%20clip-rule%3D%22evenodd%22%20style%3D%22fill%3A%20rgb(17%2C%2017%2C%2017)%20!important%3B%22%2F%3E%3C%2Fsvg%3E",
+    "favicon": "https://www.nike.com/favicon.ico?v=1",
+    "ogImage": "https://c.static-nike.com/a/images/w_1920,c_limit/mdbgldn6yg1gg88jomci/image.jpg",
+    "logoHref": "https://www.nike.com"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Selected #0 because it is visible, located in the header, and links to the homepage, which are strong indicators of the main brand logo for Nike.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": 0,
+      "text": "Shop Golf",
+      "reasoning": "Button #0 ('Shop Golf') is the primary CTA because it uses a dark background (#111111) with a contrasting white text, making it stand out. The text 'Shop Golf' is action-oriented, aligning with the primary goal of driving sales."
+    },
+    "secondary": {
+      "index": 2,
+      "text": "Shop",
+      "reasoning": "Button #2 ('Shop') is selected as the secondary CTA because it has a different background color (#FFFFFF) and serves as a less prominent action compared to the primary button."
+    },
+    "confidence": 0.95
+  },
+  "personality": {
+    "tone": "bold",
+    "energy": "high",
+    "targetAudience": "sports enthusiasts"
+  },
+  "designSystem": {
+    "framework": "bootstrap",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0.95,
+    "colors": 0.9,
+    "overall": 0.925
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 0,
+        "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, and links to the homepage, which are strong indicators of the main brand logo for Nike.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": true,
+      "llmSucceeded": true
+    }
+  }
+}

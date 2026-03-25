@@ -1,0 +1,4 @@
+/* App-level layout — minimal, sections manage their own widths */
+main {
+  overflow-x: hidden;
+}

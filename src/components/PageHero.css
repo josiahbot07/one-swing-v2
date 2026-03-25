@@ -1,0 +1,109 @@
+.page-hero {
+  min-height: calc(100svh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.page-hero--dark {
+  background: var(--color-accent);
+}
+
+.page-hero--dark .page-hero__eyebrow {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.page-hero--dark .page-hero__headline {
+  color: #ffffff;
+}
+
+.page-hero--dark .page-hero__body {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.page-hero--compact {
+  min-height: 420px;
+}
+
+.page-hero__inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: var(--space-24) var(--gutter);
+  text-align: center;
+}
+
+.page-hero__eyebrow {
+  display: block;
+  margin-bottom: var(--space-5);
+  animation: pageHeroFadeUp 0.6s var(--ease-out) both;
+}
+
+.page-hero__headline {
+  font-size: var(--text-display);
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-6);
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.page-hero__word {
+  display: inline-block;
+  margin-right: 0.25em;
+  animation: pageHeroFadeUp 0.6s var(--ease-out) both;
+}
+
+.page-hero__body {
+  max-width: 560px;
+  margin-inline: auto;
+  margin-bottom: var(--space-8);
+  font-size: var(--text-body);
+  animation: pageHeroFadeUp 0.6s var(--ease-out) 0.5s both;
+}
+
+.page-hero__actions {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  animation: pageHeroFadeUp 0.6s var(--ease-out) 0.65s both;
+}
+
+@keyframes pageHeroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  .page-hero {
+    min-height: auto;
+    padding-top: var(--space-16);
+  }
+
+  .page-hero--compact {
+    min-height: auto;
+    padding-top: var(--space-12);
+  }
+
+  .page-hero__inner {
+    padding: var(--space-16) var(--gutter);
+  }
+
+  .page-hero__actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page-hero__actions .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+}

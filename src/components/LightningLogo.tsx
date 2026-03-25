@@ -1,0 +1,60 @@
+import './LightningLogo.css';
+
+interface LightningLogoProps {
+  size?: number;
+  color?: string;
+  glow?: boolean;
+  className?: string;
+  full?: boolean;
+}
+
+export function LightningLogo({
+  size = 32,
+  color = '#2B333F',
+  glow = false,
+  className = '',
+  full = false,
+}: LightningLogoProps) {
+  const cls = `lightning-logo ${glow ? 'lightning-logo--glow' : ''} ${className}`.trim();
+
+  if (full) {
+    return (
+      <svg
+        className={cls}
+        xmlns="http://www.w3.org/2000/svg"
+        width={size}
+        height={size * (46 / 48)}
+        viewBox="0 0 48 46"
+        fill="none"
+      >
+        <defs>
+          <linearGradient id="bolt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#2B333F" />
+            <stop offset="50%" stopColor="#1A2230" />
+            <stop offset="100%" stopColor="#6B7B8F" />
+          </linearGradient>
+        </defs>
+        <path
+          fill="url(#bolt-grad)"
+          d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z"
+        />
+      </svg>
+    );
+  }
+
+  return (
+    <svg
+      className={cls}
+      xmlns="http://www.w3.org/2000/svg"
+      width={size}
+      height={size * (46 / 48)}
+      viewBox="0 0 48 46"
+      fill="none"
+    >
+      <path
+        fill={color}
+        d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z"
+      />
+    </svg>
+  );
+}
